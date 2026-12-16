@@ -1,7 +1,7 @@
 # Kurs qeydiyyatı verilənlər bazası
 
-**Tələbə:** [Adınızı və soyadınızı daxil edin]  
-**Tələbə ID:** [ID-nizi daxil edin]  
+**Tələbə:** Firuzə Əskərova  
+**Tələbə ID:** M2026200624  
 **DBMS:** PostgreSQL 15+
 
 ## Layihə
@@ -19,6 +19,7 @@ Boş PostgreSQL verilənlər bazasında psql və ya pgAdmin ilə: `schema.sql` �
 
 ## Repozitoriya təqdimatı
 Git tarixçəsini layihə üzərində işlədiyiniz müxtəlif günlərdə real mənalı commitlərlə formalaşdırın. Repozitoriyanı GitHub-a yükləyin və Blackboard-da linki təqdim edin. Müəllim məlumatı: [ad/ID və ya collaborator tələbi].
+
 
 
 
