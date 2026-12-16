@@ -5,23 +5,42 @@
 **DBMS:** PostgreSQL 15+
 
 ## Layihə
-Universitet tələbələrinin semestr üzrə kurs qeydiyyatını normallaşdırılmış relasiyalı sxemdə idarə edir. Bütün nümunə şəxslər və əlaqə məlumatları uydurmadır.
+Universitet tələbələrinin semestr üzrə kurs qeydiyyatını 3NF-də qurulmuş relyasiyalı sxemdə idarə edir. Nümunə şəxslər və e-poçt ünvanları uydurmadır.
 
-## Faylların icra ardıcıllığı
-Boş PostgreSQL verilənlər bazasında psql və ya pgAdmin ilə: `schema.sql` → `data.sql` → `queries.sql`. Q11 və Q12 nümunə UPDATE/DELETE əmrləridir; ikinci dəfə icra etdikdə Q12 silinən sətiri artıq tapmayacaq.
+## Başlama qaydası
+Boş PostgreSQL verilənlər bazasında faylları bu ardıcıllıqla icra edin:
+
+1. `schema.sql` — cədvəlləri və məhdudiyyətləri yaradır.
+2. `data.sql` — nümunə məlumatları daxil edir.
+3. `queries.sql` — Q1–Q12 sorğularını göstərir.
+
+Məsələn, `psql` ilə:
+
+```bash
+createdb kurs_qeydiyyati
+psql -d kurs_qeydiyyati -f schema.sql
+psql -d kurs_qeydiyyati -f data.sql
+psql -d kurs_qeydiyyati -f queries.sql
+```
+
+`queries.sql` faylının sonundakı Q11 və Q12 qiyməti yeniləyir və bir qeydiyyatı silir. Nəticələri təkrar yoxlamaq istəsəniz, `schema.sql` və `data.sql` fayllarını yenidən icra edib verilənlər bazasını ilkin vəziyyətə qaytarın.
 
 ## Fayllar
-- `normalization.pdf`: anomaliyalar, 1NF–3NF izahı və açarlar.
-- `er_diagram.png`: cədvəllər və əlaqələr.
-- `schema.sql`: cədvəllər və məhdudiyyətlər.
-- `data.sql`: 4 fakültə, 6 müəllim, 15 tələbə, 11 kurs, 40 qeydiyyat.
-- `queries.sql`: Q1–Q12.
 
-## Repozitoriya təqdimatı
-Git tarixçəsini layihə üzərində işlədiyiniz müxtəlif günlərdə real mənalı commitlərlə formalaşdırın. Repozitoriyanı GitHub-a yükləyin və Blackboard-da linki təqdim edin. Müəllim məlumatı: [ad/ID və ya collaborator tələbi].
+| Fayl | Məzmun |
+|---|---|
+| `normalization.pdf` | Anomaliyalar və 1NF, 2NF, 3NF mərhələləri |
+| `normalization.md` | PDF-in redaktə edilə bilən mənbə mətni |
+| `er_diagram.png` | Cədvəllər, açarlar və əlaqə kardinallığı |
+| `schema.sql` | PostgreSQL cədvəlləri, PK/FK və məhdudiyyətlər |
+| `data.sql` | 4 fakültə, 6 müəllim, 15 tələbə, 11 kurs, 40 qeydiyyat |
+| `queries.sql` | Q1–Q12: SELECT, JOIN, GROUP BY, alt sorğu, UPDATE, DELETE |
 
+Nümunələrdə tələbəsi olmayan `ECON305` kursu və kursa yazılmamış `S115` tələbəsi var.
 
+## Git tarixçəsi
+Tapşırığın qiymətləndirmə meyarı ən azı 6 mənalı commit-i 3 ayrı gündə tələb edir. Hazırkı repodakı commit-lər eyni gündə edildiyi üçün tarixçəni tələbə kimi işlədiyiniz növbəti günlərdə real dəyişikliklərlə davam etdirin; tarixləri geriyə dönük dəyişdirməyin.
 
-
-
+## Təqdimat
+Repozitoriya public-dır: https://github.com/firuzaaskerova/sql-course-registration. Blackboard-da bu repozitoriyanın linkini təqdim edin.
 
