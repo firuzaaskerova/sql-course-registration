@@ -36,7 +36,7 @@ SELECT c.course_code,
        d.department_name
 FROM courses AS c
 JOIN instructors AS i USING (instructor_id)
-JOIN departments AS d USING (department_id)
+JOIN departments AS d ON d.department_id = c.department_id
 ORDER BY c.course_code;
 
 -- Q6: Hər kursdakı tələbə sayı; tələbəsiz kurslar da daxil.
@@ -107,4 +107,5 @@ WHERE student_id = 'S114'
   AND course_code = 'PHYS101'
   AND semester = 'Yaz'
   AND academic_year = 2026;
+
 
