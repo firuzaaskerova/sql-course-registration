@@ -38,9 +38,10 @@ psql -d kurs_qeydiyyati -f queries.sql
 
 Nümunələrdə tələbəsi olmayan `ECON305` kursu və kursa yazılmamış `S115` tələbəsi var.
 
-## Git tarixçəsi
+## Yoxlama`r`nSQL faylları 19.12.2026 tarixində PGlite PostgreSQL mühərrikində yoxlanıb: schema iki dəfə uğurla icra olundu; 4 fakültə, 6 müəllim, 15 tələbə, 11 kurs və 40 qeydiyyat daxil oldu. Q1–Q10 nəticə qaytardı, Q11 bir sətri yenilədi, Q12 bir sətri sildi.`r`n`r`n## Git tarixçəsi
 Tapşırığın qiymətləndirmə meyarı ən azı 6 mənalı commit-i 3 ayrı gündə tələb edir. Hazırkı repodakı commit-lər eyni gündə edildiyi üçün tarixçəni tələbə kimi işlədiyiniz növbəti günlərdə real dəyişikliklərlə davam etdirin; tarixləri geriyə dönük dəyişdirməyin.
 
 ## Təqdimat
 Repozitoriya public-dır: https://github.com/firuzaaskerova/sql-course-registration. Blackboard-da bu repozitoriyanın linkini təqdim edin.
+
 
